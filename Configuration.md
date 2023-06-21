@@ -6,7 +6,7 @@ The Scheduler can be initialized by
 
 > Good to know:<br/>
 > If you initialized the Scheduler with the default constructor,<br/>
-> its use the default values for the initialization.
+> it use the default values for the initialization.
 
 ### Example Scheduler.json
 
