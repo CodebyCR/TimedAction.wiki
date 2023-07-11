@@ -8,5 +8,3 @@ The main goals of this framework are:
 - Expandability through a number of interfaces
 - Strong example-based documentation
 - Independence from third-party libraries
-
-

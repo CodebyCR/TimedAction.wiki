@@ -1,7 +1,7 @@
 ## The Timed Action framework is able to configure by an Scheduler.json file.
 
-The Scheduler can be initialized by 
-- the path to this file 
+The Scheduler can be initialized by
+- the path to this file
 - or a std::string the holed the content of the file.
 
 > Good to know:<br/>
@@ -36,4 +36,3 @@ The Scheduler can be initialized by
 }
 
 ```
- 
