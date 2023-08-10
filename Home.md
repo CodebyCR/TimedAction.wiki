@@ -7,6 +7,5 @@ The main goals of this framework are:
 - Simplicity with syntactic sugar
 - Expandability through a number of interfaces
 - Strong example-based documentation
-- ~~Independence from third-party libraries~~[^1]
+- ~~Independence from third-party libraries~~ <a href="https://github.com/CodebyCR/TimedAction/wiki/Design-decision#10-august-2023">Design decision 10. August 2023</a>
 
-[^1]: Please read <a href="https://github.com/CodebyCR/TimedAction/wiki/Design-decision#10-august-2023">Design decision 10. August 2023</a>
